@@ -1,0 +1,15 @@
+[1;33m**********************************************************************
+  Välkommen till mitt RECON-skript för Linux-miljö
+  Körs av: kali | Datum: 2026-12-07 15:53:09
+**********************************************************************[0m
+
+[0;36m[+] SYSTEMINFORMATION (OS & Kernel)[0m
+Linux kali 7.1.5+kali-amd64 #1 SMP PREEMPT_DYNAMIC Kali 7.1.5-1kali1 (2026-07-29) x86_64 GNU/Linux
+
+[0;36m[+] HÅRDVARA (CPU & RAM)[0m
+Model name:                              Intel(R) Core(TM) i7-10750H CPU @ 2.60GHz
+
+               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       1.0Gi       2.1Gi        10Mi       983Mi       2.8Gi
+Swap:          953Mi          0B       953Mi
+
