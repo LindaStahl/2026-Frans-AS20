@@ -11,6 +11,10 @@ Skriptet `script.sh` samlar in och presenterar viktig grundinformation om system
 1. **Välkomstbanner:** Visar vilken användare som kör skriptet (`whoami`) samt aktuellt datum och klockslag (`date`).
 2. **Systeminformation:** Hämtar information om operativsystem, värdnamn och kernel-version (`uname -a`).
 3. **Hårdvara:** Visar vilken processormodell som används (`lscpu`) samt en översikt över tillgängligt och använt RAM-minne i lättläst format (`free -h`).
+4. **Sudo-rättigheter:** Kontrollerar vilka kommandon nuvarande användare får köra med administratörsrättigheter (`sudo -l`).
+5. **Användare med skal:** Listar vilka användarkonton på systemet som har ett aktivt skal (`grep "sh$" /etc/passwd`).
+
+*Källa för behörighetskontroller (Bonus 1): [PEASS-ng / LinPEAS](https://github.com)*
 
 ##  Instruktioner för körning
 

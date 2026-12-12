@@ -26,3 +26,15 @@ lscpu | grep "Model name:"
 echo ""
 free -h
 echo ""
+
+# Bonus 1: Kontroller hämtade från LinPEAS
+
+## Källa: https://github.com -o linpeas.sh
+echo ""
+echo " Behörighetskontroll (LinPEAS)"
+echo "1. Sudo-rättigheter för användaren:"
+sudo -l
+
+echo ""
+echo "2. Användare som kan logga in med skal:"
+grep "sh$" /etc/passwd
