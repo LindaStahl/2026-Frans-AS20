@@ -24,12 +24,10 @@ Skriptet `script.sh` samlar in och presenterar viktig grundinformation om system
    ```
 3. Kör skriptet:
    ```bash
-   ./script.sh
+   ./script.s
    ```
 
 ---
-
-##  Mina script från AS20 på Frans
 
 ### Här är en skärmdump av mitt script
 ![Skärmdump](dump.png)
