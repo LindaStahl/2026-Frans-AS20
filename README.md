@@ -16,6 +16,8 @@ Skriptet `script.sh` samlar in och presenterar viktig grundinformation om system
 
 *Källa för behörighetskontroller (Bonus 1): [PEASS-ng / LinPEAS](https://github.com)*
 
+## Bonus 2 - Addat Signing key enligt instruktioner till Github.
+
 ##  Instruktioner för körning
 
 1. Klona ner repot och gå in i mappen:
