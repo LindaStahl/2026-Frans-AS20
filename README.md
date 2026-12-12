@@ -31,6 +31,6 @@ Skriptet `script.sh` samlar in och presenterar viktig grundinformation om system
 
 ##  Mina script från AS20 på Frans
 
-### Här är en skärmdump av min script
+### Här är en skärmdump av mitt script
 ![Skärmdump](dump.png)
 
