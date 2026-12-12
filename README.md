@@ -1,4 +1,4 @@
-#  Systeminformation Script
+#  RECON-Script för Linux-miljö
 
 ##  Beskrivning av projektet
 Detta projekt är en uppgift i kursen **Applied Script (AS20)** på Frans Schartaus Handelsinstitut. 
