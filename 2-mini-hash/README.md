@@ -40,7 +40,7 @@ First, navigate to the directory containing the scripts:
 
 Make the Bash scripts executable:
 
-    chmod +x CRACK-HASH.SH CRACK-SHADOW.SH
+    chmod +x crack-hash.sh crack-shadow.sh
 
 ### CRACK-HASH.SH – Hashcat
 
@@ -48,7 +48,7 @@ Runs a brute-force mask attack against MD5 hashes using Hashcat.
 
 **Run with default settings:**
 
-    ./CRACK-HASH.SH
+    ./crack-hash.sh
 
 Default settings:
 
@@ -59,7 +59,7 @@ Default settings:
 
 **Run with a custom hash file and mask:**
 
-    ./CRACK-HASH.SH hashes.txt '?d?d?d?d?d?d'
+    ./crack-hash.sh hashes.txt '?d?d?d?d?d?d'
 
 This example tests six-digit numeric combinations.
 
@@ -69,11 +69,11 @@ Runs a dictionary attack against password hashes from `/etc/shadow` using the Ro
 
 **Run with the default shadow file:**
 
-    sudo ./CRACK-SHADOW.SH
+     ./crack-shadow.sh
 
 **Run with a custom shadow file:**
 
-    sudo ./CRACK-SHADOW.SH custom_shadow.txt
+     ./crack-shadow.sh custom_shadow.txt
 
 The script:
 
