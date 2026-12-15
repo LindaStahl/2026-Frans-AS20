@@ -6,31 +6,31 @@ import secrets
 import hashlib
 
 def generate_random_number_string():
-    # Bytte till  secrets.choice
-    # Skapar en någorlunda enhetlig fördelning över alla möjliga 10-siffriga kombinationer
+    # Changed to  secrets.choice
+    # Created a reasonably uniform distribution across all possible 10-digit combinations.
     return ''.join(secrets.choice("0123456789") for X in range(PWD_LGT))
 
 def md5_hash(text):
-    # encode() konverterar sträng till bytes, vilket krävs av hashlib
-    # hexdigest() returnerar hash-värdet som en hexadecimal sträng
+    # encode() converts strings to bytes, which is required by hashlib
+    # hexdigest() returns the hash-value as a hexadecimal string
     return hashlib.md5(text.encode()).hexdigest()
 
 def main():
-    # Generera och visa lösenorden med deras hash-värden
+    # Generate and show passwords with their hash values
     for i in range(NO_PASS):
-        # Generera ett slumpmässigt lösenord med fast längd
+        # Genererate a random password with a fixed length
         password = generate_random_number_string()
 
-        # Beräkna MD5-hashen för lösenordet
+        # Calculate MD5-hash for the password
         hash_value = md5_hash(password)
 
-        # Formatera och visa resultatet med sekventiell numrering
+        # Format and show the result with sequential numbering 
         print(hash_value)
 
-# Fasta konstanter för programmet (Går att ändra på efter behov)
+# Fixed constants for the script (can be changed according to need)
 PWD_LGT = 11
 NO_PASS = 10
 
-# Standard Python idiom för att kontrollera om skriptet körs direkt!
+# Standard Python code to control that the script runs directly.
 if __name__ == "__main__":
     main()
