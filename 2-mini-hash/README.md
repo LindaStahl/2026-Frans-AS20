@@ -124,7 +124,9 @@ These scripts are developed for educational purposes as part of a cybersecurity 
 They are intended to demonstrate password security concepts, hashing techniques, and common password attacks.
 Only test passwords, hashes, and systems that you own or have explicit permission to assess.
 
+## Hashcracking exercise
 All 10 password hashes cracked in 30 minutes! Try harder next time.
+
 The screenshot below is of the cracked passwords that were generated and commited on the 14/12/2026.
 There are now new passwords in the my_passwords.txt that do not coincide. The screenshot is there to showcase 
 that the attempt to crack the previous passwords was successful.
