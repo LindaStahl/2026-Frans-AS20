@@ -91,7 +91,7 @@ Tests all possible six-digit PIN combinations, from `000000` to `999999`.
 
 **Run:**
 
-    python3 PIN2-CRACKER.PY
+    ./pin2-cracker.py
 
 The script uses a predefined target hash and compares it against each generated PIN hash until a match is found.
 
@@ -103,7 +103,7 @@ Generates ten random 11-digit numeric passwords and calculates their MD5 hashes.
 
 **Run:**
 
-    python3 SAFE-HASH-PY
+    ./safe-hash.py
 
 Default settings:
 
