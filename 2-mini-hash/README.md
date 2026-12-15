@@ -6,10 +6,10 @@ The purpose of this assignment is to explore password security by working with p
 
 The assignment includes four scripts written in Bash and Python. Each script demonstrates a different aspect of password security:
 
-- **CRACK-HASH.SH:** Uses Hashcat to perform a brute-force mask attack against MD5 password hashes. By default, it tests all five-digit combinations.
-- **CRACK-SHADOW.SH:** Uses John the Ripper to perform a dictionary attack against password hashes stored in `/etc/shadow`, using the RockYou wordlist.
-- **PIN2-CRACKER.PY:** Performs a brute-force attack against a six-digit PIN by testing every possible combination. It uses MD5 followed by SHA-1 to compare the generated hashes with a target hash.
-- **SAFE-HASH-PY:** Generates random 11-digit numeric passwords using Python's `secrets` module and calculates their MD5 hashes.
+- **crack-hash.sh:** Uses Hashcat to perform a brute-force mask attack against MD5 password hashes. By default, it tests all five-digit combinations.
+- **crack-shadow.sh:** Uses John the Ripper to perform a dictionary attack against password hashes stored in `/etc/shadow`, using the RockYou wordlist.
+- **pin2-cracker.py:** Performs a brute-force attack against a six-digit PIN by testing every possible combination. It uses MD5 followed by SHA-1 to compare the generated hashes with a target hash.
+- **safe-hash.py:** Generates random 11-digit numeric passwords using Python's `secrets` module and calculates their MD5 hashes.
 
 The scripts demonstrate how passwords can be attacked when their hashes are available and why password complexity, secure generation, and appropriate hashing methods are important.
 
@@ -42,7 +42,7 @@ Make the Bash scripts executable:
 
     chmod +x crack-hash.sh crack-shadow.sh
 
-### CRACK-HASH.SH – Hashcat
+### crack-hash.sh – Hashcat
 
 Runs a brute-force mask attack against MD5 hashes using Hashcat.
 
@@ -63,7 +63,7 @@ Default settings:
 
 This example tests six-digit numeric combinations.
 
-### CRACK-SHADOW.SH – John the Ripper
+### crack-shadow.sh – John the Ripper
 
 Runs a dictionary attack against password hashes from `/etc/shadow` using the RockYou wordlist.
 
@@ -85,7 +85,7 @@ The script:
 
 **Note:** Access to `/etc/shadow` requires administrator privileges. Only use this script on systems and password hashes you are authorized to test.
 
-### PIN2-CRACKER.PY – PIN Brute Force
+### pin2-cracker.py – PIN Brute Force
 
 Tests all possible six-digit PIN combinations, from `000000` to `999999`.
 
@@ -97,7 +97,7 @@ The script uses a predefined target hash and compares it against each generated 
 
 The PIN length and target hash can be changed directly in the script.
 
-### SAFE-HASH-PY – Secure Password Generation
+### safe-hash.py – Secure Password Generation
 
 Generates ten random 11-digit numeric passwords and calculates their MD5 hashes.
 
@@ -125,6 +125,9 @@ They are intended to demonstrate password security concepts, hashing techniques,
 Only test passwords, hashes, and systems that you own or have explicit permission to assess.
 
 All 10 password hashes cracked in 30 minutes! Try harder next time.
+The screenshot below is of the cracked passwords that were generated and commited on the 14/12/2026.
+There are now new passwords in the my_passwords.txt that do not coincide. The screenshot is there to showcase 
+that the attempt to crack the previous passwords was successful.
 
 ![Pwned](pwned.png)
 
