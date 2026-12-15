@@ -9,7 +9,9 @@ crack with Hashcat.
 - `safe-hash.py` — generates 10 passwords and prints their MD5 hashes
 - `my_passwords.txt` — the 10 generated MD5 hashes
 - `crack-hash.sh` — Hashcat mask-attack script to crack a hash file
-
+- `pwned.png` — Screenshot of hashes being cracked by Alexander
+- `pin2-cracker.py` — Script that brute-forces the SSM Pin2 challenge's 6-digit PIN by trying every combination against its SHA1(MD5(pin)) hash scheme
+- `crack_result.png` — Screenshot of hashes being cracked by me
 
 All 10 password hashes cracked in 30 minutes! Try harder next time.
 
