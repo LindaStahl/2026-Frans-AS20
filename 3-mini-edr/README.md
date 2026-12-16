@@ -1,4 +1,4 @@
-\# 3-mini-edr – AV/EDR EICAR Test and Defender Telemetry
+\# 3-mini-edr â€“ AV/EDR EICAR Test and Defender Telemetry
 
 
 
@@ -70,7 +70,7 @@ Allow PowerShell scripts to run in the current terminal session:
 
 
 
-\### av-test.py – EICAR Detection Test
+\### av-test.py â€“ EICAR Detection Test
 
 
 
@@ -98,7 +98,7 @@ The script:
 
 
 
-\### get-telemetry.ps1 – Defender Telemetry Collection
+\### get-telemetry.ps1 â€“ Defender Telemetry Collection
 
 
 
