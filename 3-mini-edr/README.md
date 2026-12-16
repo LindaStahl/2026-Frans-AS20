@@ -1,0 +1,156 @@
+\# 3-mini-edr – AV/EDR EICAR Test and Defender Telemetry
+
+
+
+\## 1. Assignment Description
+
+
+
+The purpose of this assignment is to explore endpoint detection and response (EDR) and antivirus (AV) behavior by simulating a safe malware detection event and collecting local security telemetry.
+
+
+
+The assignment includes two scripts written in Python and PowerShell. Each script demonstrates a different aspect of endpoint detection and monitoring:
+
+
+
+\- \*\*av-test.py:\*\* Generates a harmless EICAR standard antivirus test file to trigger a real-time detection and quarantine response from Microsoft Defender.
+
+\- \*\*get-telemetry.ps1:\*\* Queries Windows Defender threat detection history and local event logs to retrieve telemetry data from the simulated incident.
+
+
+
+The scripts demonstrate how endpoint security solutions detect known threat signatures and how defenders inspect telemetry logs to investigate alerts.
+
+
+
+\## 2. Requirements
+
+
+
+The scripts are intended to run in a Windows environment with Microsoft Defender Antivirus enabled.
+
+
+
+Required tools and settings:
+
+
+
+\- Windows 10 or Windows 11
+
+\- PowerShell
+
+\- Python 3
+
+\- Microsoft Defender Antivirus (Real-time protection enabled)
+
+
+
+Ensure that the working directory is not excluded from Microsoft Defender scans so the EICAR test file triggers an alert properly.
+
+
+
+\## 3. How to Run the Scripts
+
+
+
+First, open PowerShell and navigate to the directory containing the scripts:
+
+
+
+&#x20;   cd kod\\2026-Frans-AS20\\3-mini-edr
+
+
+
+Allow PowerShell scripts to run in the current terminal session:
+
+
+
+&#x20;   Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+
+
+\### av-test.py – EICAR Detection Test
+
+
+
+Creates a test file containing the standard EICAR antivirus test string to verify that real-time AV/EDR protection is active and responding.
+
+
+
+\*\*Run:\*\*
+
+
+
+&#x20;   python av-test.py
+
+
+
+The script:
+
+
+
+1\. Writes the standard EICAR test string to a temporary file on disk.
+
+2\. Triggers Microsoft Defender real-time scanning.
+
+3\. Confirms whether the file was blocked, quarantined, or removed by the AV engine.
+
+
+
+\### get-telemetry.ps1 – Defender Telemetry Collection
+
+
+
+Retrieves recent threat detection events and status information from Microsoft Defender.
+
+
+
+\*\*Run:\*\*
+
+
+
+&#x20;   .\\get-telemetry.ps1
+
+
+
+The script:
+
+
+
+1\. Queries Microsoft Defender threat history and detection logs.
+
+2\. Extracts relevant alert details (such as threat name, detection time, action taken, and affected file path).
+
+3\. Outputs the collected telemetry to the terminal for verification.
+
+
+
+\## EICAR Test Standard
+
+The EICAR test string is an industry-standard, non-malicious character string developed by the European Institute for Computer Antivirus Research. It contains no executable virus code and is completely safe to run, allowing security tools to be tested without introducing actual malware.
+
+
+
+\## Disclaimer
+
+These scripts are developed for educational purposes as part of a cybersecurity assignment.
+
+They are intended to demonstrate antivirus detection mechanisms and endpoint telemetry collection in a controlled environment.
+
+Only run security testing scripts on systems that you own or have explicit permission to assess.
+
+
+
+\## Telemetry Verification
+
+Microsoft Defender successfully detected and quarantined the EICAR test file, and the resulting alert was captured in the Windows Defender logs alongside the VirusTotal SHA-256 hash match.
+
+
+
+The screenshot below shows the execution of both scripts, the detection in the Windows Defender log, and the VirusTotal SHA-256 hash.
+
+
+
+!\[AV/EDR Telemetry Dump](dump.png)
+
