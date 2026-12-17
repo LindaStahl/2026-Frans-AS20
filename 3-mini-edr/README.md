@@ -107,8 +107,46 @@ Select-String -Path vt-lookup.py -Pattern "VT_API_KEY"
 
 Run this to make sure your real API key never ended up written anywhere in the script file itself.You should only see the variable name VT_API_KEY referenced (e.g. os.environ.get("VT_API_KEY")), never your actual key value, in the output.
 
-## Screenshot
+## Bonus 2: GitHub Actions CI Pipeline
+
+`.github/workflows/malware-scan.yml` runs automatically on every push
+and pull request targeting `main`. It installs ClamAV, updates its
+virus signatures, and scans the entire repository (excluding `.git/`)
+for known malware patterns. If ClamAV finds anything, the step exits
+with code 1 and the check fails; a clean scan exits with code 0 and
+passes.
+
+A branch ruleset on `main` requires this check to pass before any pull
+request can be merged, so a failing scan physically blocks the merge
+button rather than just reporting a warning.
+
+**Verification:**
+
+The check was tested by committing the EICAR test string to a separate
+branch (`test/malware-scan-check`) and opening a pull request against
+`main`. The scan correctly failed and blocked merging. After removing
+the test file in a follow-up commit, the check passed again and the
+merge button became available.
+
+**Run manually (optional, requires ClamAV installed locally):**
+
+```
+clamscan -r -i . --exclude-dir='^\.git$'
+```
+
+**Workflow file location:**
+
+```
+.github/workflows/malware-scan.yml
+```
+
+## Screenshots
 
 The screenshot below shows the execution of av-test.py and get-telemetry.ps1 scripts, the detection in the Windows Defender log, and the VirusTotal SHA-256 hash.
+The second and third screenshots are for the Bonus 2 exercise showing the clamAV working its magic.
 
 ![AV/EDR Telemetry Dump](dump.png)
+
+![Bonus 2 Block](clamAVblock.png)
+
+![Bonus 2 Allow](clamAVallow.png)
