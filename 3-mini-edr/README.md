@@ -85,6 +85,20 @@ Microsoft Defender detected and acted on the EICAR test file. The following was 
 - **SHA-256:** 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
 - **VirusTotal:** https://www.virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
 
-The screenshot below shows the execution of both scripts, the detection in the Windows Defender log, and the VirusTotal SHA-256 hash.
+## Bonus 1: VirusTotal Hash Lookup
+
+`vt-lookup.py` takes a SHA-256 hash (as a command-line argument or typed
+input), validates its format, and queries the VirusTotal API to check
+if it's a known/flagged file. The API key is read from the `VT_API_KEY`
+environment variable — never hardcoded or committed.
+
+**Run:**
+
+```
+$env:VT_API_KEY = "your-api-key-here"
+python vt-lookup.py <sha256-hash>
+```
+
+The screenshot below shows the execution of av-test.py and get-telemetry.ps1 scripts, the detection in the Windows Defender log, and the VirusTotal SHA-256 hash.
 
 ![AV/EDR Telemetry Dump](dump.png)
