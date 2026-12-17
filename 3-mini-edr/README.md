@@ -74,7 +74,16 @@ Only run security testing scripts on systems that you own or have explicit permi
 
 ## Telemetry Verification
 
-Microsoft Defender successfully detected and quarantined the EICAR test file, and the resulting alert was captured in the Windows Defender logs alongside the VirusTotal SHA-256 hash match.
+Microsoft Defender detected and acted on the EICAR test file. The following was captured directly from the Windows Defender Operational log (Event ID 1116 and 1117):
+
+- **Threat name:** Virus:DOS/EICAR_Test_File
+- **Threat ID:** 2147519003
+- **Severity:** Grave (Severe)
+- **Detection source:** Real-time protection
+- **Action taken:** Cuarentena (Quarantine)
+- **File path:** C:\Users\user\Desktop\AV-TEST-NOT-DANGEROUS.txt
+- **SHA-256:** 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+- **VirusTotal:** https://www.virustotal.com/gui/file/275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
 
 The screenshot below shows the execution of both scripts, the detection in the Windows Defender log, and the VirusTotal SHA-256 hash.
 
