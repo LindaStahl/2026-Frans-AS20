@@ -99,6 +99,16 @@ $env:VT_API_KEY = "your-api-key-here"
 python vt-lookup.py <sha256-hash>
 ```
 
+If you decide to fork and work further on this script, before you push it to your github please do a safety check first
+
+```
+Select-String -Path vt-lookup.py -Pattern "VT_API_KEY"
+```
+
+Run this to make sure your real API key never ended up written anywhere in the script file itself.You should only see the variable name VT_API_KEY referenced (e.g. os.environ.get("VT_API_KEY")), never your actual key value, in the output.
+
+## Screenshot
+
 The screenshot below shows the execution of av-test.py and get-telemetry.ps1 scripts, the detection in the Windows Defender log, and the VirusTotal SHA-256 hash.
 
 ![AV/EDR Telemetry Dump](dump.png)
